@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>AnbyHub.Pet</AssemblyName>
+    <RootNamespace>AnbyPet</RootNamespace>
+    <Product>安比助手</Product>
+    <Version>2.1.1</Version>
+    <NuGetAudit>false</NuGetAudit>
+    <SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <None Remove="Tests\**" />
+    <EmbeddedResource Include="assets\PetFull.png" LogicalName="AnbyPet.PetFull.png" />
+    <EmbeddedResource Include="assets\PetEmpty.png" LogicalName="AnbyPet.PetEmpty.png" />
+    <EmbeddedResource Include="assets\PetBurger.png" LogicalName="AnbyPet.PetBurger.png" />
+    <EmbeddedResource Include="assets\PetBlinkHalf.png" LogicalName="AnbyPet.PetBlinkHalf.png" />
+    <EmbeddedResource Include="assets\PetBlinkClosed.png" LogicalName="AnbyPet.PetBlinkClosed.png" />
+    <EmbeddedResource Include="assets\PetAttention.png" LogicalName="AnbyPet.PetAttention.png" />
+    <EmbeddedResource Include="assets\PetSeatLegs.png" LogicalName="AnbyPet.PetSeatLegs.png" />
+    <EmbeddedResource Include="assets\LoungeIdle.png" LogicalName="AnbyPet.LoungeIdle.png" />
+    <EmbeddedResource Include="assets\LoungeEmpty.png" LogicalName="AnbyPet.LoungeEmpty.png" />
+    <EmbeddedResource Include="assets\LoungeBlink.png" LogicalName="AnbyPet.LoungeBlink.png" />
+    <EmbeddedResource Include="assets\FullBodyLoungeBrace.png" LogicalName="AnbyPet.FullBodyLoungeBrace.png" />
+    <EmbeddedResource Include="assets\LoungeCushion.png" LogicalName="AnbyPet.LoungeCushion.png" />
+    <EmbeddedResource Include="assets\LoungeStretch.png" LogicalName="AnbyPet.LoungeStretch.png" />
+    <EmbeddedResource Include="assets\LoungeTuck.png" LogicalName="AnbyPet.LoungeTuck.png" />
+    <EmbeddedResource Include="assets\LoungeListen.png" LogicalName="AnbyPet.LoungeListen.png" />
+    <EmbeddedResource Include="assets\LoungeRestock.png" LogicalName="AnbyPet.LoungeRestock.png" />
+    <EmbeddedResource Include="assets\LoungeBlanket.png" LogicalName="AnbyPet.LoungeBlanket.png" />
+    <EmbeddedResource Include="assets\VignettePlane.png" LogicalName="AnbyPet.VignettePlane.png" />
+    <EmbeddedResource Include="assets\VignetteAirship.png" LogicalName="AnbyPet.VignetteAirship.png" />
+    <EmbeddedResource Include="assets\VignetteCreature.png" LogicalName="AnbyPet.VignetteCreature.png" />
+    <EmbeddedResource Include="assets\VignetteEncounterReady.png" LogicalName="AnbyPet.VignetteEncounterReady.png" />
+    <EmbeddedResource Include="assets\VignetteEncounterDodge.png" LogicalName="AnbyPet.VignetteEncounterDodge.png" />
+    <EmbeddedResource Include="assets\VignetteEncounterStrike.png" LogicalName="AnbyPet.VignetteEncounterStrike.png" />
+    <EmbeddedResource Include="assets\VignetteEncounterRecover.png" LogicalName="AnbyPet.VignetteEncounterRecover.png" />
+    <EmbeddedResource Include="assets\FullBodySeatCrouch.png" LogicalName="AnbyPet.FullBodySeatCrouch.png" />
+    <EmbeddedResource Include="assets\FullBodySeatExtend.png" LogicalName="AnbyPet.FullBodySeatExtend.png" />
+    <EmbeddedResource Include="assets\FullBodyStand.png" LogicalName="AnbyPet.FullBodyStand.png" />
+    <EmbeddedResource Include="assets\FullBodyWalk01.png" LogicalName="AnbyPet.FullBodyWalk01.png" />
+    <EmbeddedResource Include="assets\FullBodyWalk06.png" LogicalName="AnbyPet.FullBodyWalk06.png" />
+    <EmbeddedResource Include="assets\FullBodyGait01.png" LogicalName="AnbyPet.FullBodyGait01.png" />
+    <EmbeddedResource Include="assets\FullBodyGait02.png" LogicalName="AnbyPet.FullBodyGait02.png" />
+    <EmbeddedResource Include="assets\FullBodyGait03.png" LogicalName="AnbyPet.FullBodyGait03.png" />
+    <EmbeddedResource Include="assets\FullBodyGait04.png" LogicalName="AnbyPet.FullBodyGait04.png" />
+    <EmbeddedResource Include="assets\FullBodyGait05.png" LogicalName="AnbyPet.FullBodyGait05.png" />
+    <EmbeddedResource Include="assets\FullBodyGait06.png" LogicalName="AnbyPet.FullBodyGait06.png" />
+    <EmbeddedResource Include="assets\FullBodyGait07.png" LogicalName="AnbyPet.FullBodyGait07.png" />
+    <EmbeddedResource Include="assets\FullBodyGait08.png" LogicalName="AnbyPet.FullBodyGait08.png" />
+    <EmbeddedResource Include="assets\FullBodyFocused.png" LogicalName="AnbyPet.FullBodyFocused.png" />
+    <EmbeddedResource Include="assets\FullBodyComplete.png" LogicalName="AnbyPet.FullBodyComplete.png" />
+    <EmbeddedResource Include="assets\FullBodyAnomaly.png" LogicalName="AnbyPet.FullBodyAnomaly.png" />
+  </ItemGroup>
+</Project>

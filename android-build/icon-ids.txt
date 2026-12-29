@@ -1,0 +1,5 @@
+net.oxog.phonebox.deskpanel:drawable/ic_launcher_fg = 0x7f050000
+net.oxog.phonebox.deskpanel:drawable/ic_tile = 0x7f050001
+net.oxog.phonebox.deskpanel:drawable/ic_launcher_bg = 0x7f05000e
+net.oxog.phonebox.deskpanel:drawable/ic_launcher_mono = 0x7f05000f
+net.oxog.phonebox.deskpanel:mipmap/ic_launcher = 0x7f090000

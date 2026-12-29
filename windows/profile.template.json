@@ -1,0 +1,85 @@
+{
+  "port": 18765,
+  "lan": { "enabled": false, "port": 18766, "browserPanel": false },
+  "trustedUsbSerials": [],
+  "usb": { "reconnect": false },
+  "wifiAdb": { "autoConnect": false },
+  "updates": { "auto": false },
+  "claude": {
+    "phoneApprovals": false, "shareConversation": false, "shareSessionTitles": false,
+    "watchWsl": false, "remoteHooks": false
+  },
+  "codexBar": { "providers": [], "codexLiveQuota": false, "grokCliQuota": false },
+  "github": { "hosts": [] },
+  "weather": { "city": "", "lat": 0, "lon": 0, "unit": "celsius" },
+  "ping": { "host": "", "adapters": [] },
+  "nvidiaSmi": true,
+  "night": { "enabled": false, "brightness": 0.55 },
+  "display": {
+    "language": "zh", "homePage": "a35-home", "orientation": "landscape",
+    "idleReturnSec": 0, "switchCountdownSec": 3, "touchGraceSec": 15,
+    "minDwellSec": 15, "holdMaxMin": 0,
+    "rotationEnabled": false, "pageBar": "hidden", "pageBarSide": "right",
+    "pageAnimation": "slide", "pageSwipe": "normal", "pageEdgesCutout": false,
+    "volumeKeys": false, "proximityWake": false, "wakeOnUnlock": false,
+    "keepAwake": false, "openOnConnect": false,
+    "deskUsbOpen": true, "deskUsbWake": true, "deskUsbExit": true,
+    "deskUsbExitSec": 3, "deskAutoSleep": true, "deskSleepSec": 15,
+    "pixelShift": true, "pixelShiftDistance": 4, "idleDimMin": 0, "nightWhenDark": false, "nightWhenUnreachable": false, "lcdRetention": false,
+    "standby": "off", "standbyGraceSec": 30,
+    "vibrate": false, "showSeconds": true, "newYearShow": false,
+    "fontStyle": "system", "accent": "#d1f875",
+    "sensorTemperatureUnit": "celsius", "finishToast": false,
+    "finishSound": false, "approvalSound": false, "notifySound": false
+  },
+  "pages": [
+    {
+      "id": "a35-home", "title": "主页", "icon": "🏠", "enabled": true,
+      "widgets": [
+        { "type": "clock", "id": "a35-clock", "x": 0, "y": 0, "w": 5, "h": 3, "options": { "status": false, "weather": false, "anbyPanel": { "card": "focus", "tone": "daily", "autoReply": true, "tapReply": true, "focusTask": "专注时光", "focusMin": 25, "clockBright": 55, "pcIdleMin": 15, "spectrumEnabled": false, "issCity": "", "issLat": 0, "issLon": 0 } } },
+        { "type": "weather", "id": "a35-weather", "x": 5, "y": 0, "w": 3, "h": 3 },
+        { "type": "battery", "id": "a35-battery", "x": 8, "y": 0, "w": 3, "h": 3 },
+        { "type": "media", "id": "a35-media", "x": 0, "y": 3, "w": 7, "h": 3, "options": { "source": "pc", "showVolume": true, "volume": false, "listen": false, "lyrics": false } },
+        { "type": "meters", "id": "a35-meters", "x": 7, "y": 3, "w": 4, "h": 3, "options": { "metrics": ["cpu", "gpu", "ram", "net"] } },
+        { "type": "pagebuttons", "id": "a35-nav-home", "x": 11, "y": 0, "w": 1, "h": 6, "options": { "ids": ["a35-home","a35-game","a35-control"] } }
+      ]
+    },
+    {
+      "id": "a35-game", "title": "游戏", "icon": "🎮", "enabled": true,
+      "widgets": [
+        { "type": "games", "id": "a35-games", "x": 0, "y": 0, "w": 7, "h": 6, "options": { "source": "rtss", "hardware": true, "chart": true, "lows": true, "covers": false } },
+        { "type": "gpu", "id": "a35-gpu", "x": 7, "y": 0, "w": 4, "h": 3 },
+        { "type": "cpu", "id": "a35-cpu", "x": 7, "y": 3, "w": 4, "h": 3 },
+        { "type": "pagebuttons", "id": "a35-nav-game", "x": 11, "y": 0, "w": 1, "h": 6, "options": { "ids": ["a35-home","a35-game","a35-control"] } }
+      ]
+    },
+    {
+      "id": "a35-control", "title": "控制", "icon": "🎛️", "enabled": true,
+      "widgets": [
+        { "type": "shortcuts", "id": "a35-pc-actions", "x": 0, "y": 0, "w": 7, "h": 4, "options": { "columns": 3, "ids": ["a35-snip","a35-desktop","a35-files","a35-browser","a35-codex","a35-prev","a35-play","a35-next"] } },
+        { "type": "phoneapps", "id": "a35-apps", "x": 7, "y": 0, "w": 4, "h": 4, "options": { "only": "iVCam,Musicolet", "search": false, "badges": false } },
+        { "type": "microphone", "id": "a35-mic", "x": 0, "y": 4, "w": 3, "h": 2, "options": { "layout": "mute" } },
+        { "type": "volume", "id": "a35-volume", "x": 3, "y": 4, "w": 8, "h": 2 },
+        { "type": "pagebuttons", "id": "a35-nav-control", "x": 11, "y": 0, "w": 1, "h": 6, "options": { "ids": ["a35-home","a35-game","a35-control"] } }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "a35-auto-game", "name": "指定游戏在前台时显示游戏页",
+      "enabled": true, "when": "app-in-front", "match": "ExampleGame",
+      "then": "goto", "page": "a35-game", "forSec": 5, "countdownSec": 3,
+      "holdSec": 20, "whileActive": true, "priority": 5
+    }
+  ],
+  "shortcuts": [
+    { "id": "a35-snip", "label": "截取屏幕", "cmd": "ms-screenclip:", "icon": "✂️" },
+    { "id": "a35-desktop", "label": "显示桌面", "cmd": "builtin:keys", "args": "win+d", "icon": "🖥️" },
+    { "id": "a35-files", "label": "文件管理器", "cmd": "explorer.exe", "icon": "📂" },
+    { "id": "a35-browser", "label": "浏览器", "cmd": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "icon": "🌐" },
+    { "id": "a35-codex", "label": "Codex", "cmd": "shell:AppsFolder\\OpenAI.Codex_2p2nqsd0c76g0!App", "icon": "⌨️" },
+    { "id": "a35-prev", "label": "上一曲", "cmd": "builtin:keys", "args": "prevtrack", "icon": "⏮" },
+    { "id": "a35-play", "label": "播放 / 暂停", "cmd": "builtin:keys", "args": "playpause", "icon": "⏯" },
+    { "id": "a35-next", "label": "下一曲", "cmd": "builtin:keys", "args": "nexttrack", "icon": "⏭" }
+  ]
+}

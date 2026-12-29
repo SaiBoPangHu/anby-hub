@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>PetChecks</StartupObject>
+    <NuGetAudit>false</NuGetAudit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs;..\*.cs" Exclude="..\Storage.cs" />
+    <Compile Include="obj\StorageFixture.cs" />
+    <EmbeddedResource Include="..\assets\*.png" LogicalName="AnbyPet.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+  "name": "安比副屏助手",
+  "short_name": "安比副屏助手",
+  "description": "Anby Phone Panel · USB 桌面副屏",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#172522",
+  "theme_color": "#172522",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
