@@ -4,6 +4,22 @@ Anby Hub 2.1.1 · [中文首页](README.md) · [本项目许可证](LICENSE)
 
 本文件区分仓库内已有的代码与素材、构建时所用的工具和原生组件、运行时由使用者自行准备的程序，以及可选在线服务。某项列在这里不代表源码仓库提供它的安装包。修改或分发时请同时保留对应原始声明。下列版本依据项目文件与实际还原依赖核对，依赖升级时应重新审查。
 
+## MIT 许可适用范围
+
+[MIT 许可](LICENSE)适用于 SaiBoPangHu 在 Anby Hub 中贡献的原创程序代码。第三方软件、字体和图标沿用各自的许可。角色、美术、标志和商标不在本项目的 MIT 许可范围内。分发时请同时保留本说明和上游许可。
+
+### Scope of this notice
+
+This grant covers original software contributions to Anby Hub by the
+copyright holder above. Third-party software, fonts and icons retain their
+own copyright and license notices. In particular, PhoneBox is copyright
+(c) 2026 Ersin KOÇ and is used under the MIT license in upstream/LICENSE.
+
+Character artwork, character designs, related illustrations, logos and
+trademarks are excluded from this grant. No ownership of third-party
+characters or endorsement by their rights holders is claimed. See
+THIRD_PARTY_NOTICES.md for provenance and component-specific notices.
+
 ## 1. 直接继承与改造
 
 | 项目 | 贡献与使用范围 | 版权、许可证及核对入口 |

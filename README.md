@@ -4,6 +4,10 @@
 
 Windows x64 · Android 横屏 · USB 优先 · 可选局域网 · 版本 2.1.1
 
+**[下载 Windows x64 便携包](https://github.com/SaiBoPangHu/anby-hub/releases/download/v2.1.1/AnbyHub-v2.1.1-windows-x64.zip)** · [两端源码与 SHA-256](https://github.com/SaiBoPangHu/anby-hub/releases/tag/v2.1.1) · [构建 Android 伴侣](docs/BUILD.md#3-android-伴侣)
+
+完整解压后运行 AnbyHub.exe。只养桌宠可以跳过手机配置。连接手机需另备 Platform-Tools 并为 Android 伴侣自行签名，帧率监测需另备 PresentMon。详见[组件放置方法](docs/BUILD.md#2-usb-和帧率组件)。
+
 [首次使用](docs/GUIDE.md) · [从源码构建](docs/BUILD.md) · [工作原理](docs/ARCHITECTURE.md) · [权限与隐私](docs/PRIVACY.md) · [回归与实机验证](docs/TESTING.md) · [第三方归属](THIRD_PARTY_NOTICES.md)
 
 > 这是为个人桌面环境开发的非官方同人项目。副屏显示助手提供的卡片、状态和操作按钮，不能把 Windows 窗口像拖到第二台显示器那样拖到手机上。真机开发以 OPPO A96 5G、横屏 2400 × 1080 为主。
@@ -31,7 +35,7 @@ Windows x64 · Android 横屏 · USB 优先 · 可选局域网 · 版本 2.1.1
 ## 快速开始
 
 1. **只看源码**。Windows 主程序从 [Hub.cs](upstream/agent/PhoneBox.Agent/Hub.cs) 进入，桌宠和工作台逻辑在 [Pet](Pet)，手机界面入口见 [a35.js](upstream/android/app/src/main/assets/www/a35.js)。为兼容既有配置，代码保留 `a35-` 页面标识。
-2. **准备电脑端**。依照 [构建说明](docs/BUILD.md) 准备 .NET 10 工具链并发布 Windows 程序。保留整个输出目录。USB 和游戏帧率另需准备 Android SDK Platform-Tools 和 Intel PresentMon。仅使用桌宠时可以停用副屏。
+2. **准备电脑端**。可使用上方的便携包。自行编译时请依照 [构建说明](docs/BUILD.md) 准备 .NET 10 工具链并发布 Windows 程序。保留整个输出目录。USB 和游戏帧率另需准备 Android SDK Platform-Tools 和 Intel PresentMon。仅使用桌宠时可以停用副屏。
 3. **运行**。双击输出目录中的 `AnbyHub.exe`，在「总览」选择桌宠、副屏或两者。「副屏 → 详细设置」打开本机面板配置。窗口关闭后，启用的模块仍在托盘运行。
 4. **安装可选手机端**。构建脚本使用 [PhoneBox v0.13.4 的官方 Android 包](https://github.com/ersinkoc/phonebox/releases/tag/v0.13.4) 作为原生核心，替换界面、清单信息和图标，使用你自己的密钥重新签名。公开树不提供开发者私钥。**与 PhoneBox 使用同一包名，异签名不能直接覆盖**。已有用户请先阅读 [安装与升级](docs/GUIDE.md#android-app)。
 5. **连接个人手机**。开启 USB 调试，使用数据线，核对系统授权和电脑端设备信任。普通副屏连接成功后，若需要在手机上查看 AI 摘要，再按 [绑定工作台手机](docs/GUIDE.md#workbench-phone) 单独指定一台有线设备。
@@ -50,7 +54,7 @@ Windows x64 · Android 横屏 · USB 优先 · 可选局域网 · 版本 2.1.1
 
 - 感谢 **Ersin KOÇ** 的 [PhoneBox](https://github.com/ersinkoc/phonebox/tree/v0.13.4)。本项目基于其 Windows 代理、Android 原生应用、Web 面板及配对机制开发，保留 [原版 MIT 许可](upstream/LICENSE)。`upstream/` 含本项目的修改。
 - 桌宠和部分 AI 监测逻辑源自 [AnbyPet](https://github.com/SaiBoPangHu/anby)。帧率来自 [Intel PresentMon](https://github.com/GameTechDev/PresentMon)，轨道计算使用 [satellite.js](https://github.com/shashwatak/satellite-js)。气象与轨道数据源、图标、字体及全部组件的引用见 [第三方声明](THIRD_PARTY_NOTICES.md)。
-- 原创程序代码采用 [MIT](LICENSE)。安比·德玛拉、相关角色设定、同人图像、标志与商标不包括在本项目的 MIT 授权内。本项目与《绝区零》、米哈游、HoYoverse、PhoneBox 及相关服务提供方均无官方合作或背书关系。
+- 原创程序代码采用 [MIT](LICENSE)，详见[许可适用范围](THIRD_PARTY_NOTICES.md#mit-许可适用范围)。安比·德玛拉、相关角色设定、同人图像、标志与商标不包括在本项目的 MIT 授权内。本项目与《绝区零》、米哈游、HoYoverse、PhoneBox 及相关服务提供方均无官方合作或背书关系。
 
 ## 反馈与贡献
 
